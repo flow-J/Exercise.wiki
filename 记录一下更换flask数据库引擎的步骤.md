@@ -20,13 +20,16 @@ SQLALCHEMY_DATABASE_URI = 'postgresql://username:password@localhost:5432/databas
 
 
 sudo python manage.py db init 初始化
+
 sudo python manage.py db migrate 迁移脚本
+
 sudo python manage.py db upgrade 更新
 
 
 
 然后 psql xv
 xv=# \d 查看数据库的表
+
 xv=# \d users 查看users表结构
 
 巴拉巴拉巴拉~
