@@ -1,7 +1,8 @@
-安装
+安装 postgresql数据库
+
 sudo apt-get install postgresql-9.4
 
-sudo apt-get pgadmin3
+sudo apt-get pgadmin3 一个图形界面的管理器# ## # 
 
 进入postgresql
 sudo -u postgres -i
